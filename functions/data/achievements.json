@@ -1533,7 +1533,7 @@
         "chat": 6280,
         "points_spent": 217551,
         "effects": 29,
-        "sub": 22,
+        "sub": 23,
         "bits": 1894,
         "interactive": 12,
         "sounds": 10,
@@ -1611,7 +1611,7 @@
         "gift_hero",
         "spender_titanium"
       ],
-      "lastUpdated": "2026-11-14T14:30:24Z"
+      "lastUpdated": "2026-11-29T10:44:22Z"
     },
     "celran": {
       "counters": {
@@ -1655,7 +1655,7 @@
     },
     "miromaaldis": {
       "counters": {
-        "chat": 2091,
+        "chat": 2096,
         "points_spent": 86310,
         "effects": 54,
         "follow": 1,
@@ -1723,7 +1723,7 @@
         "bits_steady",
         "chat_expert"
       ],
-      "lastUpdated": "2026-11-22T14:40:16Z"
+      "lastUpdated": "2026-11-22T15:31:41Z"
     },
     "ramdon101": {
       "counters": {
@@ -1816,7 +1816,7 @@
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4137,
+        "chat": 4151,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1872,7 +1872,7 @@
         "chat_master_tier",
         "chat_elite"
       ],
-      "lastUpdated": "2026-11-14T16:42:41Z"
+      "lastUpdated": "2026-11-22T15:48:48Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2043,7 +2043,7 @@
     },
     "tawmae": {
       "counters": {
-        "chat": 109,
+        "chat": 113,
         "follow": 1,
         "points_spent": 12600,
         "effects": 1
@@ -2062,7 +2062,7 @@
         "spender_silver",
         "chat_regular"
       ],
-      "lastUpdated": "2026-11-07T14:16:52Z"
+      "lastUpdated": "2026-11-22T15:58:16Z"
     },
     "kripoje": {
       "counters": {
@@ -2434,7 +2434,7 @@
     "ailuridaerob": {
       "counters": {
         "follow": 1,
-        "chat": 1101,
+        "chat": 1109,
         "points_spent": 95109,
         "interactive": 21,
         "effects": 47,
@@ -2490,7 +2490,7 @@
         "bday2026_attend",
         "chat_champion"
       ],
-      "lastUpdated": "2026-11-04T20:11:33Z"
+      "lastUpdated": "2026-11-22T15:31:42Z"
     },
     "redunt86": {
       "counters": {
@@ -2669,7 +2669,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7375,
+        "chat": 7381,
         "points_spent": 191903,
         "effects": 78,
         "sub": 53,
@@ -2776,7 +2776,7 @@
         "first_caller",
         "gift_deity"
       ],
-      "lastUpdated": "2026-11-14T16:34:04Z"
+      "lastUpdated": "2026-11-29T10:44:05Z"
     },
     "purgemonster91": {
       "counters": {
@@ -2829,7 +2829,7 @@
     "insidematt": {
       "counters": {
         "follow": 1,
-        "chat": 451,
+        "chat": 452,
         "points_spent": 27701,
         "screenshot": 1,
         "sounds": 6,
@@ -2860,7 +2860,7 @@
         "biggest_fan",
         "night_owl"
       ],
-      "lastUpdated": "2026-11-22T13:49:48Z"
+      "lastUpdated": "2026-11-22T14:47:15Z"
     },
     "hodbroddpl": {
       "counters": {
@@ -3515,7 +3515,7 @@
     "chadrestricted": {
       "counters": {
         "follow": 1,
-        "chat": 3492,
+        "chat": 3494,
         "points_spent": 35201,
         "sounds": 16,
         "clips": 1,
@@ -3563,7 +3563,7 @@
         "chat_master_tier",
         "sound_dj"
       ],
-      "lastUpdated": "2026-11-14T11:17:53Z"
+      "lastUpdated": "2026-11-29T10:44:12Z"
     },
     "maximusis_": {
       "counters": {
@@ -6246,7 +6246,7 @@
     "isleenaa": {
       "counters": {
         "follow": 1,
-        "chat": 74,
+        "chat": 76,
         "sub": 1,
         "sub_tier": 1,
         "donations": 2,
@@ -6268,7 +6268,7 @@
         "total_donation_kind",
         "gift_starter"
       ],
-      "lastUpdated": "2026-11-22T12:41:56Z"
+      "lastUpdated": "2026-11-22T15:30:01Z"
     },
     "esjaytv": {
       "counters": {
@@ -6767,7 +6767,7 @@
     },
     "grimlocc": {
       "counters": {
-        "chat": 565,
+        "chat": 566,
         "follow": 1,
         "points_spent": 49200,
         "sounds": 2,
@@ -6795,7 +6795,7 @@
         "effect_first",
         "bday2026_attend"
       ],
-      "lastUpdated": "2026-10-05T20:26:17Z"
+      "lastUpdated": "2026-11-29T10:42:38Z"
     },
     "sagegaming9": {
       "counters": {
@@ -7822,12 +7822,12 @@
     },
     "reci_oh_pizza": {
       "counters": {
-        "chat": 2527,
-        "points_spent": 69853,
+        "chat": 2575,
+        "points_spent": 70553,
         "screenshot": 1,
-        "effects": 5,
+        "effects": 6,
         "sounds": 2,
-        "interactive": 67,
+        "interactive": 68,
         "special_rewards": 1,
         "follow": 1
       },
@@ -7862,7 +7862,7 @@
         "night_owl",
         "chat_expert"
       ],
-      "lastUpdated": "2026-11-22T14:30:10Z"
+      "lastUpdated": "2026-11-22T16:07:50Z"
     },
     "wigz666": {
       "counters": {
@@ -9391,7 +9391,7 @@
     },
     "trilani": {
       "counters": {
-        "chat": 54,
+        "chat": 60,
         "follow": 1,
         "points_spent": 2000,
         "sounds": 1
@@ -9406,7 +9406,7 @@
         "spender_bronze",
         "sound_first"
       ],
-      "lastUpdated": "2026-11-07T17:40:34Z"
+      "lastUpdated": "2026-11-22T15:23:24Z"
     },
     "killakris": {
       "counters": {
@@ -10062,7 +10062,7 @@
     "chillidragon": {
       "counters": {
         "follow": 1,
-        "chat": 378,
+        "chat": 379,
         "gift_subs": 30,
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
@@ -10116,7 +10116,7 @@
         "screenshot_first",
         "night_owl"
       ],
-      "lastUpdated": "2026-11-14T17:17:19Z"
+      "lastUpdated": "2026-11-29T10:35:21Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -11505,7 +11505,7 @@
     "daisie_does": {
       "counters": {
         "follow": 1,
-        "chat": 89,
+        "chat": 92,
         "points_spent": 800,
         "effects": 1
       },
@@ -11517,7 +11517,7 @@
         "chat_talker",
         "chat_conversationalist"
       ],
-      "lastUpdated": "2026-11-22T13:25:29Z"
+      "lastUpdated": "2026-11-29T10:43:27Z"
     },
     "kr1ppy": {
       "counters": {
@@ -12046,7 +12046,7 @@
       "lastUpdated": "2026-11-08T17:35:00Z"
     }
   },
-  "lastUpdated": "2026-11-22T14:40:17Z",
+  "lastUpdated": "2026-11-29T10:44:24Z",
   "totalUsers": 618,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
