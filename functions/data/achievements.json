@@ -1727,7 +1727,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5087,
+        "chat": 5090,
         "points_spent": 269554,
         "screenshot": 4,
         "follow": 1,
@@ -1812,11 +1812,11 @@
         "gift_bomb_5",
         "bits_steady"
       ],
-      "lastUpdated": "2026-11-29T11:43:13Z"
+      "lastUpdated": "2026-11-29T11:49:44Z"
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4156,
+        "chat": 4157,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1872,11 +1872,11 @@
         "chat_master_tier",
         "chat_elite"
       ],
-      "lastUpdated": "2026-11-29T11:43:35Z"
+      "lastUpdated": "2026-11-29T11:49:05Z"
     },
     "aladderinsane": {
       "counters": {
-        "chat": 1042,
+        "chat": 1043,
         "follow": 1,
         "sub": 46,
         "points_spent": 97750,
@@ -1920,7 +1920,7 @@
         "chat_enthusiast",
         "chat_champion"
       ],
-      "lastUpdated": "2026-11-29T11:47:16Z"
+      "lastUpdated": "2026-11-29T11:48:30Z"
     },
     "scoman07": {
       "counters": {
@@ -2270,7 +2270,7 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2778,
+        "chat": 2780,
         "points_spent": 366022,
         "effects": 22,
         "sounds": 18,
@@ -2329,7 +2329,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-11-22T13:21:49Z"
+      "lastUpdated": "2026-11-29T11:50:16Z"
     },
     "anzerou": {
       "counters": {
@@ -12046,7 +12046,7 @@
       "lastUpdated": "2026-11-08T17:35:00Z"
     }
   },
-  "lastUpdated": "2026-11-29T11:47:17Z",
+  "lastUpdated": "2026-11-29T11:50:29Z",
   "totalUsers": 618,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
