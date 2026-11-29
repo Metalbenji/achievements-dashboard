@@ -1727,7 +1727,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5092,
+        "chat": 5098,
         "points_spent": 269554,
         "screenshot": 4,
         "follow": 1,
@@ -1812,11 +1812,11 @@
         "gift_bomb_5",
         "bits_steady"
       ],
-      "lastUpdated": "2026-11-29T11:53:01Z"
+      "lastUpdated": "2026-11-29T14:15:12Z"
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4166,
+        "chat": 4170,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1872,11 +1872,11 @@
         "chat_master_tier",
         "chat_elite"
       ],
-      "lastUpdated": "2026-11-29T13:34:18Z"
+      "lastUpdated": "2026-11-29T14:11:42Z"
     },
     "aladderinsane": {
       "counters": {
-        "chat": 1044,
+        "chat": 1045,
         "follow": 1,
         "sub": 46,
         "points_spent": 97750,
@@ -1920,7 +1920,7 @@
         "chat_enthusiast",
         "chat_champion"
       ],
-      "lastUpdated": "2026-11-29T12:01:04Z"
+      "lastUpdated": "2026-11-29T14:01:44Z"
     },
     "scoman07": {
       "counters": {
@@ -2270,7 +2270,7 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2801,
+        "chat": 2825,
         "points_spent": 367522,
         "effects": 22,
         "sounds": 19,
@@ -2329,7 +2329,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-11-29T13:34:13Z"
+      "lastUpdated": "2026-11-29T14:27:33Z"
     },
     "anzerou": {
       "counters": {
@@ -2669,7 +2669,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7410,
+        "chat": 7416,
         "points_spent": 191903,
         "effects": 78,
         "sub": 53,
@@ -2776,7 +2776,7 @@
         "first_caller",
         "gift_deity"
       ],
-      "lastUpdated": "2026-11-29T13:24:24Z"
+      "lastUpdated": "2026-11-29T14:15:32Z"
     },
     "purgemonster91": {
       "counters": {
@@ -2865,7 +2865,7 @@
     "hodbroddpl": {
       "counters": {
         "follow": 1,
-        "chat": 517,
+        "chat": 519,
         "points_spent": 26750,
         "interactive": 10,
         "effects": 6,
@@ -2893,7 +2893,7 @@
         "night_owl",
         "bday2026_attend"
       ],
-      "lastUpdated": "2026-11-29T11:20:33Z"
+      "lastUpdated": "2026-11-29T14:16:23Z"
     },
     "qyainiana": {
       "counters": {
@@ -8380,7 +8380,7 @@
     "mamialex": {
       "counters": {
         "follow": 1,
-        "chat": 64,
+        "chat": 100,
         "points_spent": 1000
       },
       "unlockedAchievements": [
@@ -8389,9 +8389,10 @@
         "chat_talker",
         "weekend_warrior",
         "chat_conversationalist",
-        "spender_bronze"
+        "spender_bronze",
+        "chat_regular"
       ],
-      "lastUpdated": "2026-11-29T13:51:41Z"
+      "lastUpdated": "2026-11-29T14:28:56Z"
     },
     "m3rcutio": {
       "counters": {
@@ -10064,7 +10065,7 @@
     "chillidragon": {
       "counters": {
         "follow": 1,
-        "chat": 380,
+        "chat": 381,
         "gift_subs": 30,
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
@@ -10118,7 +10119,7 @@
         "screenshot_first",
         "night_owl"
       ],
-      "lastUpdated": "2026-11-29T11:20:43Z"
+      "lastUpdated": "2026-11-29T14:20:35Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -12052,7 +12053,7 @@
       "lastUpdated": "2026-11-08T17:35:00Z"
     }
   },
-  "lastUpdated": "2026-11-29T13:51:42Z",
+  "lastUpdated": "2026-11-29T14:28:57Z",
   "totalUsers": 618,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
