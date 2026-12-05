@@ -2530,7 +2530,7 @@
       "counters": {
         "points_spent": 144302,
         "follow": 1,
-        "chat": 1809,
+        "chat": 1810,
         "effects": 166,
         "screenshot": 23,
         "sounds": 7,
@@ -2595,7 +2595,7 @@
         "chat_expert",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-05T17:08:17Z"
+      "lastUpdated": "2026-12-05T17:18:01Z"
     },
     "syn__________": {
       "counters": {
@@ -3333,11 +3333,11 @@
     "mistycal_eu": {
       "counters": {
         "follow": 1,
-        "chat": 2650,
+        "chat": 2651,
         "points_spent": 153851,
         "sounds": 14,
         "effects": 162,
-        "sub": 55,
+        "sub": 56,
         "bits": 14974,
         "interactive": 11,
         "screenshot": 13,
@@ -3434,7 +3434,7 @@
         "gift_deity",
         "interactive_regular"
       ],
-      "lastUpdated": "2026-11-22T13:39:33Z"
+      "lastUpdated": "2026-12-05T17:19:29Z"
     },
     "andilippi": {
       "counters": {
@@ -7637,7 +7637,7 @@
     "draxenthor": {
       "counters": {
         "follow": 1,
-        "chat": 807,
+        "chat": 808,
         "points_spent": 25550,
         "interactive": 1,
         "screenshot": 2,
@@ -7680,7 +7680,7 @@
         "gift_thoughtful",
         "gift_supporter"
       ],
-      "lastUpdated": "2026-11-08T12:11:41Z"
+      "lastUpdated": "2026-12-05T17:11:28Z"
     },
     "kikinplays_": {
       "counters": {
@@ -10488,7 +10488,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 872,
+        "chat": 878,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10525,7 +10525,7 @@
         "bits_small",
         "bits_regular"
       ],
-      "lastUpdated": "2026-12-05T17:09:42Z"
+      "lastUpdated": "2026-12-05T17:15:12Z"
     },
     "vrishcath": {
       "counters": {
@@ -12065,7 +12065,7 @@
       "lastUpdated": "2026-12-05T17:05:20Z"
     }
   },
-  "lastUpdated": "2026-12-05T17:09:43Z",
+  "lastUpdated": "2026-12-05T17:19:30Z",
   "totalUsers": 619,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
