@@ -1727,7 +1727,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5108,
+        "chat": 5125,
         "points_spent": 269554,
         "screenshot": 4,
         "follow": 1,
@@ -1812,11 +1812,11 @@
         "gift_bomb_5",
         "bits_steady"
       ],
-      "lastUpdated": "2026-12-05T16:23:10Z"
+      "lastUpdated": "2026-12-05T17:02:15Z"
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4179,
+        "chat": 4210,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1873,7 +1873,7 @@
         "chat_elite",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-05T16:19:37Z"
+      "lastUpdated": "2026-12-05T16:38:13Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2530,12 +2530,12 @@
       "counters": {
         "points_spent": 143802,
         "follow": 1,
-        "chat": 1803,
+        "chat": 1804,
         "effects": 166,
         "screenshot": 23,
         "sounds": 7,
         "bits": 300,
-        "sub": 48,
+        "sub": 49,
         "interactive": 21,
         "sub_tier": 1,
         "gift_subs": 1
@@ -2595,7 +2595,7 @@
         "chat_expert",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-11-14T08:28:50Z"
+      "lastUpdated": "2026-12-05T17:02:27Z"
     },
     "syn__________": {
       "counters": {
@@ -3689,7 +3689,7 @@
     "awildbubbles": {
       "counters": {
         "follow": 1,
-        "chat": 5582,
+        "chat": 5585,
         "sub": 56,
         "points_spent": 2350,
         "screenshot": 1,
@@ -3745,7 +3745,7 @@
         "raid_tier1_captain",
         "spender_bronze"
       ],
-      "lastUpdated": "2026-11-14T14:11:36Z"
+      "lastUpdated": "2026-12-05T16:37:04Z"
     },
     "majesty81": {
       "counters": {
@@ -4655,7 +4655,7 @@
     "saluda777": {
       "counters": {
         "follow": 1,
-        "chat": 294,
+        "chat": 298,
         "points_spent": 2700,
         "effects": 2
       },
@@ -4673,7 +4673,7 @@
         "chat_frequent",
         "effect_first"
       ],
-      "lastUpdated": "2026-11-14T16:36:38Z"
+      "lastUpdated": "2026-12-05T17:02:15Z"
     },
     "neburgy": {
       "counters": {
@@ -4836,11 +4836,12 @@
     },
     "dustingorbit": {
       "counters": {
-        "chat": 30,
+        "chat": 34,
         "follow": 1,
         "points_spent": 300,
         "effects": 1,
-        "sounds": 1
+        "sounds": 1,
+        "raid": 1
       },
       "unlockedAchievements": [
         "weekend_warrior",
@@ -4849,9 +4850,10 @@
         "effect_first",
         "sound_first",
         "chat_talker",
-        "chat_conversationalist"
+        "chat_conversationalist",
+        "raid_tier1_captain"
       ],
-      "lastUpdated": "2026-06-20T12:57:56Z"
+      "lastUpdated": "2026-12-05T16:26:30Z"
     },
     "stephen_thornley1997": {
       "counters": {
@@ -7823,7 +7825,7 @@
     },
     "reci_oh_pizza": {
       "counters": {
-        "chat": 2586,
+        "chat": 2593,
         "points_spent": 70553,
         "screenshot": 1,
         "effects": 6,
@@ -7863,7 +7865,7 @@
         "night_owl",
         "chat_expert"
       ],
-      "lastUpdated": "2026-12-05T15:59:45Z"
+      "lastUpdated": "2026-12-05T16:27:21Z"
     },
     "wigz666": {
       "counters": {
@@ -11513,7 +11515,7 @@
     "daisie_does": {
       "counters": {
         "follow": 1,
-        "chat": 96,
+        "chat": 98,
         "points_spent": 800,
         "effects": 1
       },
@@ -11525,7 +11527,7 @@
         "chat_talker",
         "chat_conversationalist"
       ],
-      "lastUpdated": "2026-11-29T15:15:36Z"
+      "lastUpdated": "2026-12-05T16:50:49Z"
     },
     "kr1ppy": {
       "counters": {
@@ -12054,7 +12056,7 @@
       "lastUpdated": "2026-11-08T17:35:00Z"
     }
   },
-  "lastUpdated": "2026-12-05T16:25:24Z",
+  "lastUpdated": "2026-12-05T17:02:28Z",
   "totalUsers": 618,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
