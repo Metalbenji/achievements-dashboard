@@ -1727,7 +1727,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5125,
+        "chat": 5128,
         "points_spent": 269554,
         "screenshot": 4,
         "follow": 1,
@@ -1812,7 +1812,7 @@
         "gift_bomb_5",
         "bits_steady"
       ],
-      "lastUpdated": "2026-12-05T17:02:15Z"
+      "lastUpdated": "2026-12-05T17:04:44Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -2530,7 +2530,7 @@
       "counters": {
         "points_spent": 143802,
         "follow": 1,
-        "chat": 1804,
+        "chat": 1808,
         "effects": 166,
         "screenshot": 23,
         "sounds": 7,
@@ -2595,7 +2595,7 @@
         "chat_expert",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-05T17:02:27Z"
+      "lastUpdated": "2026-12-05T17:05:06Z"
     },
     "syn__________": {
       "counters": {
@@ -4655,7 +4655,7 @@
     "saluda777": {
       "counters": {
         "follow": 1,
-        "chat": 298,
+        "chat": 299,
         "points_spent": 2700,
         "effects": 2
       },
@@ -4673,7 +4673,7 @@
         "chat_frequent",
         "effect_first"
       ],
-      "lastUpdated": "2026-12-05T17:02:15Z"
+      "lastUpdated": "2026-12-05T17:03:18Z"
     },
     "neburgy": {
       "counters": {
@@ -12054,10 +12054,19 @@
         "raid_tier1_captain"
       ],
       "lastUpdated": "2026-11-08T17:35:00Z"
+    },
+    "lobitodevarfino1978": {
+      "counters": {
+        "chat": 1
+      },
+      "unlockedAchievements": [
+        "weekend_warrior"
+      ],
+      "lastUpdated": "2026-12-05T17:05:20Z"
     }
   },
-  "lastUpdated": "2026-12-05T17:02:28Z",
-  "totalUsers": 618,
+  "lastUpdated": "2026-12-05T17:05:21Z",
+  "totalUsers": 619,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
 }
