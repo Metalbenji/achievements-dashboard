@@ -1530,7 +1530,7 @@
     },
     "little_lilith_": {
       "counters": {
-        "chat": 6311,
+        "chat": 6321,
         "points_spent": 217551,
         "effects": 29,
         "sub": 23,
@@ -1611,7 +1611,7 @@
         "gift_hero",
         "spender_titanium"
       ],
-      "lastUpdated": "2026-12-05T15:42:33Z"
+      "lastUpdated": "2026-12-05T15:49:11Z"
     },
     "celran": {
       "counters": {
@@ -1727,7 +1727,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5098,
+        "chat": 5101,
         "points_spent": 269554,
         "screenshot": 4,
         "follow": 1,
@@ -1812,7 +1812,7 @@
         "gift_bomb_5",
         "bits_steady"
       ],
-      "lastUpdated": "2026-11-29T14:15:12Z"
+      "lastUpdated": "2026-12-05T16:09:38Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -1820,7 +1820,7 @@
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
-        "sub": 47,
+        "sub": 48,
         "effects": 6,
         "sounds": 1,
         "clips": 3,
@@ -1870,9 +1870,10 @@
         "raid_tier1_captain",
         "bday2026_attend",
         "chat_master_tier",
-        "chat_elite"
+        "chat_elite",
+        "sub_legendary"
       ],
-      "lastUpdated": "2026-11-29T14:11:42Z"
+      "lastUpdated": "2026-12-05T16:14:33Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2612,7 +2613,7 @@
     "initiis_novum": {
       "counters": {
         "follow": 1,
-        "chat": 613,
+        "chat": 623,
         "sub": 38,
         "points_spent": 9400,
         "screenshot": 2,
@@ -2664,7 +2665,7 @@
         "bday2026_attend",
         "sub_master"
       ],
-      "lastUpdated": "2026-12-05T15:42:45Z"
+      "lastUpdated": "2026-12-05T15:48:38Z"
     },
     "nicolaswuffwuff": {
       "counters": {
@@ -3850,7 +3851,7 @@
     "suze_o_0": {
       "counters": {
         "follow": 1,
-        "chat": 276,
+        "chat": 277,
         "points_spent": 902,
         "effects": 2,
         "sounds": 2
@@ -3870,7 +3871,7 @@
         "chat_frequent",
         "bday2026_attend"
       ],
-      "lastUpdated": "2026-11-29T13:42:02Z"
+      "lastUpdated": "2026-12-05T15:43:40Z"
     },
     "hero_zappz": {
       "counters": {
@@ -3946,7 +3947,7 @@
     "richie_fit": {
       "counters": {
         "follow": 1,
-        "chat": 2536,
+        "chat": 2541,
         "points_spent": 87651,
         "effects": 7,
         "interactive": 19,
@@ -3984,7 +3985,7 @@
         "bday2026_attend",
         "raid_tier1_captain"
       ],
-      "lastUpdated": "2026-11-29T13:32:55Z"
+      "lastUpdated": "2026-12-05T16:14:29Z"
     },
     "roffelonator": {
       "counters": {
@@ -7822,7 +7823,7 @@
     },
     "reci_oh_pizza": {
       "counters": {
-        "chat": 2575,
+        "chat": 2586,
         "points_spent": 70553,
         "screenshot": 1,
         "effects": 6,
@@ -7862,7 +7863,7 @@
         "night_owl",
         "chat_expert"
       ],
-      "lastUpdated": "2026-11-22T16:07:50Z"
+      "lastUpdated": "2026-12-05T15:59:45Z"
     },
     "wigz666": {
       "counters": {
@@ -11382,7 +11383,7 @@
     },
     "dangerduck_": {
       "counters": {
-        "chat": 233,
+        "chat": 235,
         "follow": 1,
         "points_spent": 2550,
         "effects": 5
@@ -11398,7 +11399,7 @@
         "chat_regular",
         "chat_frequent"
       ],
-      "lastUpdated": "2026-11-07T13:58:22Z"
+      "lastUpdated": "2026-12-05T15:56:04Z"
     },
     "konkrs": {
       "counters": {
@@ -12053,7 +12054,7 @@
       "lastUpdated": "2026-11-08T17:35:00Z"
     }
   },
-  "lastUpdated": "2026-12-05T15:42:46Z",
+  "lastUpdated": "2026-12-05T16:14:34Z",
   "totalUsers": 618,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
