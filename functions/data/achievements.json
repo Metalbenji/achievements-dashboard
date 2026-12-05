@@ -1816,7 +1816,7 @@
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4211,
+        "chat": 4215,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1873,7 +1873,7 @@
         "chat_elite",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-05T17:26:58Z"
+      "lastUpdated": "2026-12-05T17:32:39Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2271,7 +2271,7 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2833,
+        "chat": 2835,
         "points_spent": 367522,
         "effects": 22,
         "sounds": 19,
@@ -2330,7 +2330,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-12-05T17:21:12Z"
+      "lastUpdated": "2026-12-05T17:35:50Z"
     },
     "anzerou": {
       "counters": {
@@ -3333,12 +3333,12 @@
     "mistycal_eu": {
       "counters": {
         "follow": 1,
-        "chat": 2653,
+        "chat": 2656,
         "points_spent": 153851,
         "sounds": 14,
         "effects": 162,
         "sub": 56,
-        "bits": 14974,
+        "bits": 15074,
         "interactive": 11,
         "screenshot": 13,
         "gift_subs": 530,
@@ -3432,9 +3432,10 @@
         "donation_caring",
         "gift_bomb_75",
         "gift_deity",
-        "interactive_regular"
+        "interactive_regular",
+        "bits_master"
       ],
-      "lastUpdated": "2026-12-05T17:25:10Z"
+      "lastUpdated": "2026-12-05T17:34:51Z"
     },
     "andilippi": {
       "counters": {
@@ -3947,7 +3948,7 @@
     "richie_fit": {
       "counters": {
         "follow": 1,
-        "chat": 2546,
+        "chat": 2549,
         "points_spent": 87651,
         "effects": 7,
         "interactive": 19,
@@ -3985,7 +3986,7 @@
         "bday2026_attend",
         "raid_tier1_captain"
       ],
-      "lastUpdated": "2026-12-05T16:18:42Z"
+      "lastUpdated": "2026-12-05T17:36:05Z"
     },
     "roffelonator": {
       "counters": {
@@ -12063,10 +12064,19 @@
         "weekend_warrior"
       ],
       "lastUpdated": "2026-12-05T17:05:20Z"
+    },
+    "exscares1973": {
+      "counters": {
+        "chat": 1
+      },
+      "unlockedAchievements": [
+        "weekend_warrior"
+      ],
+      "lastUpdated": "2026-12-05T17:36:06Z"
     }
   },
-  "lastUpdated": "2026-12-05T17:28:51Z",
-  "totalUsers": 619,
+  "lastUpdated": "2026-12-05T17:36:07Z",
+  "totalUsers": 620,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
 }
