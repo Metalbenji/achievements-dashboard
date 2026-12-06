@@ -2271,7 +2271,7 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2849,
+        "chat": 2862,
         "points_spent": 367523,
         "effects": 22,
         "sounds": 19,
@@ -2330,7 +2330,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-12-06T09:18:55Z"
+      "lastUpdated": "2026-12-06T09:34:13Z"
     },
     "anzerou": {
       "counters": {
@@ -2670,7 +2670,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7426,
+        "chat": 7431,
         "points_spent": 191903,
         "effects": 78,
         "sub": 53,
@@ -2777,7 +2777,7 @@
         "first_caller",
         "gift_deity"
       ],
-      "lastUpdated": "2026-12-06T09:18:43Z"
+      "lastUpdated": "2026-12-06T09:30:44Z"
     },
     "purgemonster91": {
       "counters": {
@@ -3022,7 +3022,7 @@
       "counters": {
         "follow": 1,
         "chat": 1195,
-        "sub": 47,
+        "sub": 48,
         "points_spent": 53151,
         "interactive": 4,
         "sounds": 3,
@@ -3100,9 +3100,10 @@
         "total_donation_kind",
         "donation_kind",
         "total_donation_champion",
-        "spender_gold"
+        "spender_gold",
+        "sub_legendary"
       ],
-      "lastUpdated": "2026-11-14T11:52:18Z"
+      "lastUpdated": "2026-12-06T09:35:28Z"
     },
     "umenneske94": {
       "counters": {
@@ -5912,7 +5913,7 @@
     "i_am_t3x": {
       "counters": {
         "follow": 1,
-        "chat": 420,
+        "chat": 425,
         "points_spent": 14102,
         "effects": 12,
         "sounds": 1
@@ -5937,7 +5938,7 @@
         "chat_dedicated",
         "spender_silver"
       ],
-      "lastUpdated": "2026-11-07T16:18:47Z"
+      "lastUpdated": "2026-12-06T09:23:36Z"
     },
     "stellabellas": {
       "counters": {
@@ -8875,7 +8876,7 @@
         "follow": 1,
         "sub": 5,
         "sub_tier": 1,
-        "points_spent": 11100,
+        "points_spent": 12100,
         "effects": 2,
         "sounds": 1
       },
@@ -8899,7 +8900,7 @@
         "sound_first",
         "sub_committed"
       ],
-      "lastUpdated": "2026-12-06T09:18:02Z"
+      "lastUpdated": "2026-12-06T09:24:10Z"
     },
     "rainbowunicornwatchdog": {
       "counters": {
@@ -10496,7 +10497,7 @@
         "effects": 1,
         "sub_tier": 1,
         "gift_subs": 1,
-        "bits": 200
+        "bits": 300
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -10525,9 +10526,10 @@
         "sub_diamond",
         "bits_tiny",
         "bits_small",
-        "bits_regular"
+        "bits_regular",
+        "bits_steady"
       ],
-      "lastUpdated": "2026-12-06T09:16:08Z"
+      "lastUpdated": "2026-12-06T09:18:58Z"
     },
     "vrishcath": {
       "counters": {
@@ -11517,7 +11519,7 @@
     "daisie_does": {
       "counters": {
         "follow": 1,
-        "chat": 102,
+        "chat": 110,
         "points_spent": 800,
         "effects": 1
       },
@@ -11530,7 +11532,7 @@
         "chat_conversationalist",
         "chat_regular"
       ],
-      "lastUpdated": "2026-12-06T09:13:44Z"
+      "lastUpdated": "2026-12-06T09:35:20Z"
     },
     "kr1ppy": {
       "counters": {
@@ -12077,7 +12079,7 @@
       "lastUpdated": "2026-12-05T17:36:06Z"
     }
   },
-  "lastUpdated": "2026-12-06T09:19:00Z",
+  "lastUpdated": "2026-12-06T09:35:30Z",
   "totalUsers": 620,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
