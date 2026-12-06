@@ -6273,7 +6273,9 @@
         "donation_kind",
         "total_donation_kind",
         "gift_starter",
-        "spender_bronze"
+        "spender_bronze",
+        "spender_iron",
+        "spender_silver"
       ],
       "lastUpdated": "2026-12-06T12:21:47Z"
     },
@@ -12093,7 +12095,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-06T12:21:48Z",
+  "lastUpdated": "2026-12-06T12:21:50Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
