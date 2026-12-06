@@ -1877,7 +1877,7 @@
     },
     "aladderinsane": {
       "counters": {
-        "chat": 1046,
+        "chat": 1047,
         "follow": 1,
         "sub": 46,
         "points_spent": 97750,
@@ -1921,7 +1921,7 @@
         "chat_enthusiast",
         "chat_champion"
       ],
-      "lastUpdated": "2026-12-06T12:02:46Z"
+      "lastUpdated": "2026-12-06T12:13:21Z"
     },
     "scoman07": {
       "counters": {
@@ -4870,7 +4870,7 @@
       "counters": {
         "sub": 55,
         "follow": 1,
-        "chat": 1278,
+        "chat": 1283,
         "points_spent": 2253,
         "sounds": 1,
         "interactive": 1,
@@ -4914,7 +4914,7 @@
         "gift_kind",
         "chat_champion"
       ],
-      "lastUpdated": "2026-12-06T11:54:15Z"
+      "lastUpdated": "2026-12-06T12:09:06Z"
     },
     "tiickiingb0mb2": {
       "counters": {
@@ -6251,12 +6251,13 @@
     "isleenaa": {
       "counters": {
         "follow": 1,
-        "chat": 76,
+        "chat": 77,
         "sub": 1,
         "sub_tier": 1,
         "donations": 2,
         "total_donated": 4000,
-        "gift_subs": 1
+        "gift_subs": 1,
+        "points_spent": 10000
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -6271,9 +6272,10 @@
         "total_donation_generous",
         "donation_kind",
         "total_donation_kind",
-        "gift_starter"
+        "gift_starter",
+        "spender_bronze"
       ],
-      "lastUpdated": "2026-11-22T15:30:01Z"
+      "lastUpdated": "2026-12-06T12:21:47Z"
     },
     "esjaytv": {
       "counters": {
@@ -10071,7 +10073,7 @@
     "chillidragon": {
       "counters": {
         "follow": 1,
-        "chat": 381,
+        "chat": 382,
         "gift_subs": 30,
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
@@ -10125,7 +10127,7 @@
         "screenshot_first",
         "night_owl"
       ],
-      "lastUpdated": "2026-11-29T14:20:35Z"
+      "lastUpdated": "2026-12-06T12:08:56Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -10491,7 +10493,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 889,
+        "chat": 890,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10529,7 +10531,7 @@
         "bits_regular",
         "bits_steady"
       ],
-      "lastUpdated": "2026-12-06T12:06:22Z"
+      "lastUpdated": "2026-12-06T12:08:57Z"
     },
     "vrishcath": {
       "counters": {
@@ -10681,7 +10683,7 @@
     },
     "rahzie1": {
       "counters": {
-        "chat": 244,
+        "chat": 247,
         "follow": 1,
         "points_spent": 3000,
         "sounds": 1
@@ -10698,7 +10700,7 @@
         "sound_first",
         "chat_frequent"
       ],
-      "lastUpdated": "2026-12-06T11:38:12Z"
+      "lastUpdated": "2026-12-06T12:13:22Z"
     },
     "00lemonada8": {
       "counters": {
@@ -11366,7 +11368,7 @@
     },
     "apostlerp": {
       "counters": {
-        "chat": 25,
+        "chat": 30,
         "points_spent": 700,
         "effects": 1,
         "follow": 1
@@ -11379,7 +11381,7 @@
         "follow_supporter",
         "chat_conversationalist"
       ],
-      "lastUpdated": "2026-12-06T12:07:29Z"
+      "lastUpdated": "2026-12-06T12:12:54Z"
     },
     "metalfury666": {
       "counters": {
@@ -12091,7 +12093,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-06T12:07:31Z",
+  "lastUpdated": "2026-12-06T12:21:48Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
