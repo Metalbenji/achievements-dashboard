@@ -6257,7 +6257,8 @@
         "donations": 2,
         "total_donated": 4000,
         "gift_subs": 1,
-        "points_spent": 10000
+        "points_spent": 10000,
+        "sounds": 1
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -6275,9 +6276,10 @@
         "gift_starter",
         "spender_bronze",
         "spender_iron",
-        "spender_silver"
+        "spender_silver",
+        "sound_first"
       ],
-      "lastUpdated": "2026-12-06T12:21:47Z"
+      "lastUpdated": "2026-12-06T12:21:50Z"
     },
     "esjaytv": {
       "counters": {
@@ -7831,7 +7833,7 @@
     },
     "reci_oh_pizza": {
       "counters": {
-        "chat": 2625,
+        "chat": 2631,
         "points_spent": 70553,
         "screenshot": 1,
         "effects": 6,
@@ -7871,7 +7873,7 @@
         "night_owl",
         "chat_expert"
       ],
-      "lastUpdated": "2026-12-06T10:48:26Z"
+      "lastUpdated": "2026-12-06T12:26:27Z"
     },
     "wigz666": {
       "counters": {
@@ -11370,8 +11372,8 @@
     },
     "apostlerp": {
       "counters": {
-        "chat": 30,
-        "points_spent": 700,
+        "chat": 37,
+        "points_spent": 1000,
         "effects": 1,
         "follow": 1
       },
@@ -11381,9 +11383,10 @@
         "chat_talker",
         "effect_first",
         "follow_supporter",
-        "chat_conversationalist"
+        "chat_conversationalist",
+        "spender_bronze"
       ],
-      "lastUpdated": "2026-12-06T12:12:54Z"
+      "lastUpdated": "2026-12-06T12:38:31Z"
     },
     "metalfury666": {
       "counters": {
@@ -12095,7 +12098,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-06T12:21:50Z",
+  "lastUpdated": "2026-12-06T12:38:32Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
