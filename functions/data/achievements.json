@@ -1877,7 +1877,7 @@
     },
     "aladderinsane": {
       "counters": {
-        "chat": 1045,
+        "chat": 1046,
         "follow": 1,
         "sub": 46,
         "points_spent": 97750,
@@ -1921,7 +1921,7 @@
         "chat_enthusiast",
         "chat_champion"
       ],
-      "lastUpdated": "2026-11-29T14:01:44Z"
+      "lastUpdated": "2026-12-06T12:02:46Z"
     },
     "scoman07": {
       "counters": {
@@ -2271,7 +2271,7 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2890,
+        "chat": 2897,
         "points_spent": 367523,
         "effects": 22,
         "sounds": 19,
@@ -2330,7 +2330,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-12-06T11:31:13Z"
+      "lastUpdated": "2026-12-06T12:01:30Z"
     },
     "anzerou": {
       "counters": {
@@ -3334,7 +3334,7 @@
     "mistycal_eu": {
       "counters": {
         "follow": 1,
-        "chat": 2664,
+        "chat": 2668,
         "points_spent": 155251,
         "sounds": 14,
         "effects": 163,
@@ -3348,8 +3348,8 @@
         "largest_gift_bomb": 345,
         "clips": 2,
         "sub_tier": 2,
-        "donations": 3,
-        "total_donated": 25500,
+        "donations": 4,
+        "total_donated": 26000,
         "big_donation": 2
       },
       "unlockedAchievements": [
@@ -3436,7 +3436,7 @@
         "interactive_regular",
         "bits_master"
       ],
-      "lastUpdated": "2026-12-06T10:34:39Z"
+      "lastUpdated": "2026-12-06T12:05:18Z"
     },
     "andilippi": {
       "counters": {
@@ -4870,7 +4870,7 @@
       "counters": {
         "sub": 55,
         "follow": 1,
-        "chat": 1267,
+        "chat": 1278,
         "points_spent": 2253,
         "sounds": 1,
         "interactive": 1,
@@ -4914,7 +4914,7 @@
         "gift_kind",
         "chat_champion"
       ],
-      "lastUpdated": "2026-12-06T11:43:54Z"
+      "lastUpdated": "2026-12-06T11:54:15Z"
     },
     "tiickiingb0mb2": {
       "counters": {
@@ -11368,15 +11368,17 @@
       "counters": {
         "chat": 22,
         "points_spent": 700,
-        "effects": 1
+        "effects": 1,
+        "follow": 1
       },
       "unlockedAchievements": [
         "weekend_warrior",
         "chat_newbie",
         "chat_talker",
-        "effect_first"
+        "effect_first",
+        "follow_supporter"
       ],
-      "lastUpdated": "2026-08-23T17:20:52Z"
+      "lastUpdated": "2026-12-06T12:05:47Z"
     },
     "metalfury666": {
       "counters": {
@@ -12088,7 +12090,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-06T11:43:55Z",
+  "lastUpdated": "2026-12-06T12:05:48Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
