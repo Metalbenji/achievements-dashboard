@@ -6743,7 +6743,7 @@
     "cas_ttv": {
       "counters": {
         "follow": 1,
-        "chat": 515,
+        "chat": 523,
         "sub": 23,
         "sub_tier": 1,
         "points_spent": 1850,
@@ -6774,7 +6774,7 @@
         "spender_bronze",
         "interactive_first"
       ],
-      "lastUpdated": "2026-11-29T13:02:44Z"
+      "lastUpdated": "2026-12-06T13:07:30Z"
     },
     "grimlocc": {
       "counters": {
@@ -11372,10 +11372,12 @@
     },
     "apostlerp": {
       "counters": {
-        "chat": 37,
+        "chat": 47,
         "points_spent": 1000,
-        "effects": 1,
-        "follow": 1
+        "effects": 2,
+        "follow": 1,
+        "sub": 2,
+        "sub_tier": 1
       },
       "unlockedAchievements": [
         "weekend_warrior",
@@ -11384,9 +11386,12 @@
         "effect_first",
         "follow_supporter",
         "chat_conversationalist",
-        "spender_bronze"
+        "spender_bronze",
+        "sub_tier1",
+        "sub_first_month",
+        "sub_supporter"
       ],
-      "lastUpdated": "2026-12-06T12:38:31Z"
+      "lastUpdated": "2026-12-06T13:17:10Z"
     },
     "metalfury666": {
       "counters": {
@@ -12098,7 +12103,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-06T12:38:32Z",
+  "lastUpdated": "2026-12-06T13:17:12Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
