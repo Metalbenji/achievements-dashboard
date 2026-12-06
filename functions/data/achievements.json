@@ -2271,8 +2271,8 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2844,
-        "points_spent": 367522,
+        "chat": 2845,
+        "points_spent": 367523,
         "effects": 22,
         "sounds": 19,
         "sub": 45,
@@ -2330,7 +2330,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-12-06T09:05:11Z"
+      "lastUpdated": "2026-12-06T09:07:31Z"
     },
     "anzerou": {
       "counters": {
@@ -2670,7 +2670,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7421,
+        "chat": 7423,
         "points_spent": 191903,
         "effects": 78,
         "sub": 53,
@@ -2777,7 +2777,7 @@
         "first_caller",
         "gift_deity"
       ],
-      "lastUpdated": "2026-12-06T09:06:41Z"
+      "lastUpdated": "2026-12-06T09:11:38Z"
     },
     "purgemonster91": {
       "counters": {
@@ -8873,7 +8873,7 @@
         "raid": 2,
         "chat": 128,
         "follow": 1,
-        "sub": 4,
+        "sub": 5,
         "sub_tier": 1,
         "points_spent": 11100,
         "effects": 2,
@@ -8896,9 +8896,10 @@
         "sub_dedicated",
         "spender_iron",
         "spender_silver",
-        "sound_first"
+        "sound_first",
+        "sub_committed"
       ],
-      "lastUpdated": "2026-12-06T09:05:13Z"
+      "lastUpdated": "2026-12-06T09:11:51Z"
     },
     "rainbowunicornwatchdog": {
       "counters": {
@@ -11516,7 +11517,7 @@
     "daisie_does": {
       "counters": {
         "follow": 1,
-        "chat": 100,
+        "chat": 101,
         "points_spent": 800,
         "effects": 1
       },
@@ -11529,7 +11530,7 @@
         "chat_conversationalist",
         "chat_regular"
       ],
-      "lastUpdated": "2026-12-06T09:06:43Z"
+      "lastUpdated": "2026-12-06T09:11:31Z"
     },
     "kr1ppy": {
       "counters": {
@@ -12076,7 +12077,7 @@
       "lastUpdated": "2026-12-05T17:36:06Z"
     }
   },
-  "lastUpdated": "2026-12-06T09:06:44Z",
+  "lastUpdated": "2026-12-06T09:11:53Z",
   "totalUsers": 620,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
