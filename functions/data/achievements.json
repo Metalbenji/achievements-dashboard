@@ -10491,7 +10491,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 888,
+        "chat": 889,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10529,7 +10529,7 @@
         "bits_regular",
         "bits_steady"
       ],
-      "lastUpdated": "2026-12-06T09:18:58Z"
+      "lastUpdated": "2026-12-06T12:06:22Z"
     },
     "vrishcath": {
       "counters": {
@@ -11366,7 +11366,7 @@
     },
     "apostlerp": {
       "counters": {
-        "chat": 22,
+        "chat": 25,
         "points_spent": 700,
         "effects": 1,
         "follow": 1
@@ -11376,9 +11376,10 @@
         "chat_newbie",
         "chat_talker",
         "effect_first",
-        "follow_supporter"
+        "follow_supporter",
+        "chat_conversationalist"
       ],
-      "lastUpdated": "2026-12-06T12:05:47Z"
+      "lastUpdated": "2026-12-06T12:07:29Z"
     },
     "metalfury666": {
       "counters": {
@@ -12090,7 +12091,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-06T12:05:48Z",
+  "lastUpdated": "2026-12-06T12:07:31Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
