@@ -1530,7 +1530,7 @@
     },
     "little_lilith_": {
       "counters": {
-        "chat": 6347,
+        "chat": 6348,
         "points_spent": 217551,
         "effects": 29,
         "sub": 23,
@@ -1611,7 +1611,7 @@
         "gift_hero",
         "spender_titanium"
       ],
-      "lastUpdated": "2026-12-06T11:33:23Z"
+      "lastUpdated": "2026-12-06T13:25:56Z"
     },
     "celran": {
       "counters": {
@@ -1816,7 +1816,7 @@
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4223,
+        "chat": 4226,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1873,7 +1873,7 @@
         "chat_elite",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-05T18:00:31Z"
+      "lastUpdated": "2026-12-06T14:20:36Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2271,7 +2271,7 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2897,
+        "chat": 2904,
         "points_spent": 367523,
         "effects": 22,
         "sounds": 19,
@@ -2330,7 +2330,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-12-06T12:01:30Z"
+      "lastUpdated": "2026-12-06T14:04:26Z"
     },
     "anzerou": {
       "counters": {
@@ -3949,7 +3949,7 @@
     "richie_fit": {
       "counters": {
         "follow": 1,
-        "chat": 2551,
+        "chat": 2559,
         "points_spent": 87651,
         "effects": 7,
         "interactive": 19,
@@ -3987,7 +3987,7 @@
         "bday2026_attend",
         "raid_tier1_captain"
       ],
-      "lastUpdated": "2026-12-05T17:55:29Z"
+      "lastUpdated": "2026-12-06T13:57:37Z"
     },
     "roffelonator": {
       "counters": {
@@ -7833,7 +7833,7 @@
     },
     "reci_oh_pizza": {
       "counters": {
-        "chat": 2631,
+        "chat": 2634,
         "points_spent": 70553,
         "screenshot": 1,
         "effects": 6,
@@ -7873,7 +7873,7 @@
         "night_owl",
         "chat_expert"
       ],
-      "lastUpdated": "2026-12-06T12:26:27Z"
+      "lastUpdated": "2026-12-06T14:08:45Z"
     },
     "wigz666": {
       "counters": {
@@ -10555,7 +10555,7 @@
         "points_spent": 55850,
         "effects": 34,
         "follow": 1,
-        "chat": 297,
+        "chat": 300,
         "gift_subs": 7,
         "bits": 200120,
         "interactive": 14,
@@ -10605,9 +10605,10 @@
         "spender_gold",
         "bits_deity",
         "sub_tier2",
-        "gift_thoughtful"
+        "gift_thoughtful",
+        "chat_dedicated"
       ],
-      "lastUpdated": "2026-11-22T12:19:56Z"
+      "lastUpdated": "2026-12-08T20:50:39Z"
     },
     "lokonak": {
       "counters": {
@@ -11372,7 +11373,7 @@
     },
     "apostlerp": {
       "counters": {
-        "chat": 47,
+        "chat": 48,
         "points_spent": 1000,
         "effects": 2,
         "follow": 1,
@@ -11391,7 +11392,7 @@
         "sub_first_month",
         "sub_supporter"
       ],
-      "lastUpdated": "2026-12-06T13:17:10Z"
+      "lastUpdated": "2026-12-06T13:18:15Z"
     },
     "metalfury666": {
       "counters": {
@@ -11534,7 +11535,7 @@
     "daisie_does": {
       "counters": {
         "follow": 1,
-        "chat": 113,
+        "chat": 114,
         "points_spent": 800,
         "effects": 1
       },
@@ -11547,7 +11548,7 @@
         "chat_conversationalist",
         "chat_regular"
       ],
-      "lastUpdated": "2026-12-06T11:33:26Z"
+      "lastUpdated": "2026-12-06T14:20:27Z"
     },
     "kr1ppy": {
       "counters": {
@@ -12103,7 +12104,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-06T13:17:12Z",
+  "lastUpdated": "2026-12-08T20:50:40Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
