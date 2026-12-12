@@ -2271,7 +2271,7 @@
     "mattyuk937": {
       "counters": {
         "follow": 1,
-        "chat": 2904,
+        "chat": 2905,
         "points_spent": 367523,
         "effects": 22,
         "sounds": 19,
@@ -2330,7 +2330,7 @@
         "spender_diamond",
         "gift_starter"
       ],
-      "lastUpdated": "2026-12-12T15:38:17Z"
+      "lastUpdated": "2026-12-12T15:40:54Z"
     },
     "anzerou": {
       "counters": {
@@ -2530,7 +2530,7 @@
       "counters": {
         "points_spent": 145652,
         "follow": 1,
-        "chat": 1818,
+        "chat": 1826,
         "effects": 166,
         "screenshot": 24,
         "sounds": 7,
@@ -2595,7 +2595,7 @@
         "chat_expert",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-12T10:16:20Z"
+      "lastUpdated": "2026-12-12T15:50:21Z"
     },
     "syn__________": {
       "counters": {
@@ -3693,7 +3693,7 @@
     "awildbubbles": {
       "counters": {
         "follow": 1,
-        "chat": 5590,
+        "chat": 5595,
         "sub": 57,
         "points_spent": 2350,
         "screenshot": 1,
@@ -3749,7 +3749,7 @@
         "raid_tier1_captain",
         "spender_bronze"
       ],
-      "lastUpdated": "2026-12-06T10:24:09Z"
+      "lastUpdated": "2026-12-12T15:45:17Z"
     },
     "majesty81": {
       "counters": {
@@ -4659,7 +4659,7 @@
     "saluda777": {
       "counters": {
         "follow": 1,
-        "chat": 299,
+        "chat": 300,
         "points_spent": 2700,
         "effects": 2
       },
@@ -4675,9 +4675,10 @@
         "bday2026_attend",
         "spender_bronze",
         "chat_frequent",
-        "effect_first"
+        "effect_first",
+        "chat_dedicated"
       ],
-      "lastUpdated": "2026-12-05T17:03:18Z"
+      "lastUpdated": "2026-12-12T15:51:05Z"
     },
     "neburgy": {
       "counters": {
@@ -12107,7 +12108,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-12T15:38:18Z",
+  "lastUpdated": "2026-12-12T15:51:06Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
