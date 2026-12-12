@@ -1655,7 +1655,7 @@
     },
     "miromaaldis": {
       "counters": {
-        "chat": 2099,
+        "chat": 2107,
         "points_spent": 86710,
         "effects": 54,
         "follow": 1,
@@ -1723,7 +1723,7 @@
         "bits_steady",
         "chat_expert"
       ],
-      "lastUpdated": "2026-12-06T09:47:37Z"
+      "lastUpdated": "2026-12-12T09:09:07Z"
     },
     "ramdon101": {
       "counters": {
@@ -2673,7 +2673,7 @@
         "chat": 7441,
         "points_spent": 191903,
         "effects": 78,
-        "sub": 53,
+        "sub": 54,
         "sounds": 11,
         "bits": 6200,
         "screenshot": 7,
@@ -2777,7 +2777,7 @@
         "first_caller",
         "gift_deity"
       ],
-      "lastUpdated": "2026-12-06T10:36:14Z"
+      "lastUpdated": "2026-12-12T09:09:10Z"
     },
     "purgemonster91": {
       "counters": {
@@ -10077,7 +10077,7 @@
     "chillidragon": {
       "counters": {
         "follow": 1,
-        "chat": 382,
+        "chat": 384,
         "gift_subs": 30,
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
@@ -10131,7 +10131,7 @@
         "screenshot_first",
         "night_owl"
       ],
-      "lastUpdated": "2026-12-06T12:08:56Z"
+      "lastUpdated": "2026-12-12T09:05:27Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -10552,8 +10552,8 @@
       "counters": {
         "sub": 4,
         "sub_tier": 2,
-        "points_spent": 55850,
-        "effects": 34,
+        "points_spent": 55950,
+        "effects": 35,
         "follow": 1,
         "chat": 300,
         "gift_subs": 7,
@@ -10608,7 +10608,7 @@
         "gift_thoughtful",
         "chat_dedicated"
       ],
-      "lastUpdated": "2026-12-08T20:50:39Z"
+      "lastUpdated": "2026-12-12T09:01:26Z"
     },
     "lokonak": {
       "counters": {
@@ -11535,7 +11535,7 @@
     "daisie_does": {
       "counters": {
         "follow": 1,
-        "chat": 114,
+        "chat": 115,
         "points_spent": 800,
         "effects": 1
       },
@@ -11548,7 +11548,7 @@
         "chat_conversationalist",
         "chat_regular"
       ],
-      "lastUpdated": "2026-12-06T14:20:27Z"
+      "lastUpdated": "2026-12-12T09:06:39Z"
     },
     "kr1ppy": {
       "counters": {
@@ -12104,7 +12104,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-08T20:50:40Z",
+  "lastUpdated": "2026-12-12T09:09:12Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
