@@ -1655,7 +1655,7 @@
     },
     "miromaaldis": {
       "counters": {
-        "chat": 2133,
+        "chat": 2136,
         "points_spent": 86710,
         "effects": 54,
         "follow": 1,
@@ -1667,7 +1667,7 @@
         "raid": 8,
         "clips": 1,
         "sub_tier": 1,
-        "gift_subs": 1
+        "gift_subs": 2
       },
       "unlockedAchievements": [
         "weekend_warrior",
@@ -1721,13 +1721,14 @@
         "bday2026_attend",
         "gift_starter",
         "bits_steady",
-        "chat_expert"
+        "chat_expert",
+        "gift_kind"
       ],
-      "lastUpdated": "2026-12-19T09:38:38Z"
+      "lastUpdated": "2026-12-19T09:46:54Z"
     },
     "ramdon101": {
       "counters": {
-        "chat": 5192,
+        "chat": 5196,
         "points_spent": 269554,
         "screenshot": 4,
         "follow": 1,
@@ -1813,7 +1814,7 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-19T09:31:29Z"
+      "lastUpdated": "2026-12-19T09:46:38Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -3699,9 +3700,9 @@
         "points_spent": 2350,
         "screenshot": 1,
         "sub_tier": 1,
-        "gift_subs": 72,
-        "gift_bombs": 1,
-        "total_gift_bomb_subs": 71,
+        "gift_subs": 77,
+        "gift_bombs": 2,
+        "total_gift_bomb_subs": 76,
         "largest_gift_bomb": 71,
         "raid": 1
       },
@@ -3748,7 +3749,9 @@
         "gift_angel",
         "gift_patron",
         "raid_tier1_captain",
-        "spender_bronze"
+        "spender_bronze",
+        "gift_bomb_5",
+        "gift_guardian"
       ],
       "lastUpdated": "2026-12-12T15:45:17Z"
     },
@@ -7837,7 +7840,7 @@
     },
     "reci_oh_pizza": {
       "counters": {
-        "chat": 2660,
+        "chat": 2662,
         "points_spent": 70953,
         "screenshot": 1,
         "effects": 6,
@@ -7877,7 +7880,7 @@
         "night_owl",
         "chat_expert"
       ],
-      "lastUpdated": "2026-12-19T09:43:02Z"
+      "lastUpdated": "2026-12-19T09:43:33Z"
     },
     "wigz666": {
       "counters": {
@@ -9670,7 +9673,7 @@
     },
     "plexhii": {
       "counters": {
-        "chat": 2623,
+        "chat": 2625,
         "follow": 1,
         "points_spent": 76500,
         "effects": 13,
@@ -9712,7 +9715,7 @@
         "sub_dedicated",
         "sub_committed"
       ],
-      "lastUpdated": "2026-11-29T13:33:06Z"
+      "lastUpdated": "2026-12-19T09:45:44Z"
     },
     "noggen_": {
       "counters": {
@@ -12109,7 +12112,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-19T09:43:05Z",
+  "lastUpdated": "2026-12-19T09:47:02Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
