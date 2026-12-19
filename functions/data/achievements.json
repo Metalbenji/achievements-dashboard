@@ -1728,7 +1728,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5242,
+        "chat": 5243,
         "points_spent": 280654,
         "screenshot": 4,
         "follow": 1,
@@ -1814,7 +1814,7 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-19T11:37:04Z"
+      "lastUpdated": "2026-12-19T11:38:21Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -2672,7 +2672,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7525,
+        "chat": 7526,
         "points_spent": 193903,
         "effects": 78,
         "sub": 54,
@@ -2782,7 +2782,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-19T11:36:31Z"
+      "lastUpdated": "2026-12-19T11:38:27Z"
     },
     "purgemonster91": {
       "counters": {
@@ -5922,8 +5922,8 @@
       "counters": {
         "follow": 1,
         "chat": 467,
-        "points_spent": 21452,
-        "effects": 12,
+        "points_spent": 21852,
+        "effects": 13,
         "sounds": 2,
         "bits": 25,
         "screenshot": 1
@@ -5951,7 +5951,7 @@
         "bits_small",
         "screenshot_first"
       ],
-      "lastUpdated": "2026-12-19T11:38:07Z"
+      "lastUpdated": "2026-12-19T11:38:45Z"
     },
     "stellabellas": {
       "counters": {
@@ -8891,7 +8891,7 @@
     "trippledad": {
       "counters": {
         "raid": 2,
-        "chat": 137,
+        "chat": 138,
         "follow": 1,
         "sub": 5,
         "sub_tier": 1,
@@ -8921,7 +8921,7 @@
         "sub_committed",
         "gift_starter"
       ],
-      "lastUpdated": "2026-12-19T11:37:15Z"
+      "lastUpdated": "2026-12-19T11:38:43Z"
     },
     "rainbowunicornwatchdog": {
       "counters": {
@@ -10094,7 +10094,7 @@
     "chillidragon": {
       "counters": {
         "follow": 1,
-        "chat": 414,
+        "chat": 415,
         "gift_subs": 30,
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
@@ -10152,7 +10152,7 @@
         "spender_gold",
         "sound_first"
       ],
-      "lastUpdated": "2026-12-19T11:37:32Z"
+      "lastUpdated": "2026-12-19T11:38:39Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -10323,12 +10323,13 @@
     },
     "jafewafe": {
       "counters": {
-        "chat": 80,
+        "chat": 81,
         "follow": 1,
-        "points_spent": 300,
+        "points_spent": 650,
         "effects": 1,
         "sounds": 1,
-        "bits": 95
+        "bits": 95,
+        "screenshot": 1
       },
       "unlockedAchievements": [
         "weekend_warrior",
@@ -10341,9 +10342,10 @@
         "bits_small",
         "bits_regular",
         "chat_conversationalist",
-        "bday2026_attend"
+        "bday2026_attend",
+        "screenshot_first"
       ],
-      "lastUpdated": "2026-12-19T11:35:59Z"
+      "lastUpdated": "2026-12-19T11:38:52Z"
     },
     "durindur": {
       "counters": {
@@ -12143,7 +12145,7 @@
       "lastUpdated": "2026-12-19T11:04:36Z"
     }
   },
-  "lastUpdated": "2026-12-19T11:38:08Z",
+  "lastUpdated": "2026-12-19T11:38:53Z",
   "totalUsers": 622,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
