@@ -3321,7 +3321,7 @@
     "bludshed187": {
       "counters": {
         "follow": 1,
-        "chat": 112,
+        "chat": 113,
         "points_spent": 1
       },
       "unlockedAchievements": [
@@ -3334,7 +3334,7 @@
         "first_caller",
         "chat_regular"
       ],
-      "lastUpdated": "2026-11-01T13:05:43Z"
+      "lastUpdated": "2026-12-19T12:46:14Z"
     },
     "mistycal_eu": {
       "counters": {
@@ -8405,8 +8405,10 @@
     "mamialex": {
       "counters": {
         "follow": 1,
-        "chat": 115,
-        "points_spent": 1000
+        "chat": 121,
+        "points_spent": 1000,
+        "sub": 18,
+        "sub_tier": 1
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -8415,9 +8417,18 @@
         "weekend_warrior",
         "chat_conversationalist",
         "spender_bronze",
-        "chat_regular"
+        "chat_regular",
+        "sub_tier1",
+        "sub_first_month",
+        "sub_supporter",
+        "sub_loyal",
+        "sub_dedicated",
+        "sub_committed",
+        "sub_veteran",
+        "sub_champion",
+        "sub_platinum"
       ],
-      "lastUpdated": "2026-12-19T12:45:06Z"
+      "lastUpdated": "2026-12-19T12:47:44Z"
     },
     "m3rcutio": {
       "counters": {
@@ -12148,15 +12159,17 @@
     },
     "yeaanna": {
       "counters": {
-        "follow": 1
+        "follow": 1,
+        "chat": 4
       },
       "unlockedAchievements": [
-        "follow_supporter"
+        "follow_supporter",
+        "weekend_warrior"
       ],
-      "lastUpdated": "2026-12-19T12:45:32Z"
+      "lastUpdated": "2026-12-19T12:46:28Z"
     }
   },
-  "lastUpdated": "2026-12-19T12:45:33Z",
+  "lastUpdated": "2026-12-19T12:47:47Z",
   "totalUsers": 623,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
