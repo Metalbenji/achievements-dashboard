@@ -1530,7 +1530,7 @@
     },
     "little_lilith_": {
       "counters": {
-        "chat": 6441,
+        "chat": 6442,
         "points_spent": 217551,
         "effects": 29,
         "sub": 23,
@@ -1611,7 +1611,7 @@
         "gift_hero",
         "spender_titanium"
       ],
-      "lastUpdated": "2026-12-19T11:37:17Z"
+      "lastUpdated": "2026-12-19T11:40:02Z"
     },
     "celran": {
       "counters": {
@@ -1728,7 +1728,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5243,
+        "chat": 5245,
         "points_spent": 280654,
         "screenshot": 4,
         "follow": 1,
@@ -1742,7 +1742,7 @@
         "gift_bombs": 2,
         "total_gift_bomb_subs": 164,
         "largest_gift_bomb": 159,
-        "bits": 500
+        "bits": 600
       },
       "unlockedAchievements": [
         "chat_newbie",
@@ -1814,7 +1814,7 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-19T11:38:21Z"
+      "lastUpdated": "2026-12-19T11:41:32Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -2673,12 +2673,12 @@
       "counters": {
         "follow": 1,
         "chat": 7526,
-        "points_spent": 193903,
+        "points_spent": 194253,
         "effects": 78,
         "sub": 54,
         "sounds": 11,
         "bits": 6200,
-        "screenshot": 7,
+        "screenshot": 8,
         "clips": 40,
         "gift_subs": 515,
         "gift_bombs": 4,
@@ -2782,7 +2782,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-19T11:38:27Z"
+      "lastUpdated": "2026-12-19T11:39:48Z"
     },
     "purgemonster91": {
       "counters": {
@@ -5922,11 +5922,11 @@
       "counters": {
         "follow": 1,
         "chat": 467,
-        "points_spent": 21852,
+        "points_spent": 22202,
         "effects": 13,
         "sounds": 2,
         "bits": 25,
-        "screenshot": 1
+        "screenshot": 2
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -5951,7 +5951,7 @@
         "bits_small",
         "screenshot_first"
       ],
-      "lastUpdated": "2026-12-19T11:38:45Z"
+      "lastUpdated": "2026-12-19T11:39:38Z"
     },
     "stellabellas": {
       "counters": {
@@ -10094,7 +10094,7 @@
     "chillidragon": {
       "counters": {
         "follow": 1,
-        "chat": 415,
+        "chat": 416,
         "gift_subs": 30,
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
@@ -10152,7 +10152,7 @@
         "spender_gold",
         "sound_first"
       ],
-      "lastUpdated": "2026-12-19T11:38:39Z"
+      "lastUpdated": "2026-12-19T11:40:26Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -10323,9 +10323,9 @@
     },
     "jafewafe": {
       "counters": {
-        "chat": 81,
+        "chat": 84,
         "follow": 1,
-        "points_spent": 650,
+        "points_spent": 1000,
         "effects": 1,
         "sounds": 1,
         "bits": 95,
@@ -10343,9 +10343,10 @@
         "bits_regular",
         "chat_conversationalist",
         "bday2026_attend",
-        "screenshot_first"
+        "screenshot_first",
+        "spender_bronze"
       ],
-      "lastUpdated": "2026-12-19T11:38:52Z"
+      "lastUpdated": "2026-12-19T11:41:39Z"
     },
     "durindur": {
       "counters": {
@@ -10520,7 +10521,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 916,
+        "chat": 918,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10565,7 +10566,7 @@
         "gift_kind",
         "gift_caring"
       ],
-      "lastUpdated": "2026-12-19T11:31:34Z"
+      "lastUpdated": "2026-12-19T11:41:30Z"
     },
     "vrishcath": {
       "counters": {
@@ -12145,7 +12146,7 @@
       "lastUpdated": "2026-12-19T11:04:36Z"
     }
   },
-  "lastUpdated": "2026-12-19T11:38:53Z",
+  "lastUpdated": "2026-12-19T11:41:40Z",
   "totalUsers": 622,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
