@@ -1728,7 +1728,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5264,
+        "chat": 5265,
         "points_spent": 280654,
         "screenshot": 4,
         "follow": 1,
@@ -1814,11 +1814,11 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-19T12:50:28Z"
+      "lastUpdated": "2026-12-19T13:09:53Z"
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4239,
+        "chat": 4244,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1875,7 +1875,7 @@
         "chat_elite",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-12T13:21:40Z"
+      "lastUpdated": "2026-12-19T13:04:58Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2672,7 +2672,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7545,
+        "chat": 7552,
         "points_spent": 195603,
         "effects": 78,
         "sub": 54,
@@ -2782,7 +2782,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-19T12:08:38Z"
+      "lastUpdated": "2026-12-19T13:09:32Z"
     },
     "purgemonster91": {
       "counters": {
@@ -4108,7 +4108,7 @@
     "kurenaii": {
       "counters": {
         "follow": 1,
-        "chat": 166
+        "chat": 168
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -4121,7 +4121,7 @@
         "bday2026_attend",
         "chat_regular"
       ],
-      "lastUpdated": "2026-11-04T20:50:41Z"
+      "lastUpdated": "2026-12-19T13:03:51Z"
     },
     "ryanstephenson232": {
       "counters": {
@@ -10533,7 +10533,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 927,
+        "chat": 929,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10578,7 +10578,7 @@
         "gift_kind",
         "gift_caring"
       ],
-      "lastUpdated": "2026-12-19T12:50:33Z"
+      "lastUpdated": "2026-12-19T13:07:48Z"
     },
     "vrishcath": {
       "counters": {
@@ -10702,11 +10702,11 @@
     "elvi0396": {
       "counters": {
         "follow": 1,
-        "chat": 274,
+        "chat": 280,
         "points_spent": 7450,
         "effects": 9,
         "interactive": 4,
-        "sub": 3,
+        "sub": 4,
         "sub_tier": 1
       },
       "unlockedAchievements": [
@@ -10725,9 +10725,10 @@
         "sub_first_month",
         "sub_supporter",
         "sub_loyal",
-        "spender_iron"
+        "spender_iron",
+        "sub_dedicated"
       ],
-      "lastUpdated": "2026-11-01T20:08:17Z"
+      "lastUpdated": "2026-12-19T13:09:59Z"
     },
     "rahzie1": {
       "counters": {
@@ -11580,7 +11581,7 @@
     "daisie_does": {
       "counters": {
         "follow": 1,
-        "chat": 175,
+        "chat": 178,
         "points_spent": 800,
         "effects": 1
       },
@@ -11593,7 +11594,7 @@
         "chat_conversationalist",
         "chat_regular"
       ],
-      "lastUpdated": "2026-12-19T12:51:45Z"
+      "lastUpdated": "2026-12-19T13:00:46Z"
     },
     "kr1ppy": {
       "counters": {
@@ -12160,14 +12161,14 @@
     "yeaanna": {
       "counters": {
         "follow": 1,
-        "chat": 5
+        "chat": 6
       },
       "unlockedAchievements": [
         "follow_supporter",
         "weekend_warrior",
         "chat_newbie"
       ],
-      "lastUpdated": "2026-12-19T12:51:44Z"
+      "lastUpdated": "2026-12-19T12:57:45Z"
     },
     "mr_flibble___": {
       "counters": {
@@ -12181,7 +12182,7 @@
       "lastUpdated": "2026-12-19T12:52:17Z"
     }
   },
-  "lastUpdated": "2026-12-19T12:52:18Z",
+  "lastUpdated": "2026-12-19T13:10:01Z",
   "totalUsers": 624,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
