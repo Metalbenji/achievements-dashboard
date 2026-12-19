@@ -1728,7 +1728,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5245,
+        "chat": 5246,
         "points_spent": 280654,
         "screenshot": 4,
         "follow": 1,
@@ -1814,7 +1814,7 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-19T11:41:32Z"
+      "lastUpdated": "2026-12-19T11:41:44Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -2673,12 +2673,12 @@
       "counters": {
         "follow": 1,
         "chat": 7526,
-        "points_spent": 194253,
+        "points_spent": 194603,
         "effects": 78,
         "sub": 54,
         "sounds": 11,
         "bits": 6200,
-        "screenshot": 8,
+        "screenshot": 9,
         "clips": 40,
         "gift_subs": 515,
         "gift_bombs": 4,
@@ -2782,7 +2782,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-19T11:39:48Z"
+      "lastUpdated": "2026-12-19T11:42:06Z"
     },
     "purgemonster91": {
       "counters": {
@@ -5922,11 +5922,11 @@
       "counters": {
         "follow": 1,
         "chat": 467,
-        "points_spent": 22202,
+        "points_spent": 25052,
         "effects": 13,
         "sounds": 2,
         "bits": 25,
-        "screenshot": 2
+        "screenshot": 3
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -5949,9 +5949,10 @@
         "spender_silver",
         "bits_tiny",
         "bits_small",
-        "screenshot_first"
+        "screenshot_first",
+        "spender_electrum"
       ],
-      "lastUpdated": "2026-12-19T11:39:38Z"
+      "lastUpdated": "2026-12-19T11:43:50Z"
     },
     "stellabellas": {
       "counters": {
@@ -10099,7 +10100,7 @@
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
         "largest_gift_bomb": 5,
-        "points_spent": 70651,
+        "points_spent": 71051,
         "effects": 3,
         "bits": 1472,
         "clips": 3,
@@ -10152,7 +10153,7 @@
         "spender_gold",
         "sound_first"
       ],
-      "lastUpdated": "2026-12-19T11:40:26Z"
+      "lastUpdated": "2026-12-19T11:42:23Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -10329,7 +10330,7 @@
         "effects": 1,
         "sounds": 1,
         "bits": 95,
-        "screenshot": 1
+        "screenshot": 2
       },
       "unlockedAchievements": [
         "weekend_warrior",
@@ -10346,7 +10347,7 @@
         "screenshot_first",
         "spender_bronze"
       ],
-      "lastUpdated": "2026-12-19T11:41:39Z"
+      "lastUpdated": "2026-12-19T11:41:40Z"
     },
     "durindur": {
       "counters": {
@@ -12146,7 +12147,7 @@
       "lastUpdated": "2026-12-19T11:04:36Z"
     }
   },
-  "lastUpdated": "2026-12-19T11:41:40Z",
+  "lastUpdated": "2026-12-19T11:43:51Z",
   "totalUsers": 622,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
