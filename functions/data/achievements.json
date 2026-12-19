@@ -1728,7 +1728,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5263,
+        "chat": 5264,
         "points_spent": 280654,
         "screenshot": 4,
         "follow": 1,
@@ -1814,7 +1814,7 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-19T12:39:40Z"
+      "lastUpdated": "2026-12-19T12:50:28Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -8405,7 +8405,7 @@
     "mamialex": {
       "counters": {
         "follow": 1,
-        "chat": 121,
+        "chat": 131,
         "points_spent": 1000,
         "sub": 18,
         "sub_tier": 1
@@ -8428,7 +8428,7 @@
         "sub_champion",
         "sub_platinum"
       ],
-      "lastUpdated": "2026-12-19T12:47:44Z"
+      "lastUpdated": "2026-12-19T12:50:57Z"
     },
     "m3rcutio": {
       "counters": {
@@ -10533,7 +10533,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 926,
+        "chat": 927,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10578,7 +10578,7 @@
         "gift_kind",
         "gift_caring"
       ],
-      "lastUpdated": "2026-12-19T12:05:53Z"
+      "lastUpdated": "2026-12-19T12:50:33Z"
     },
     "vrishcath": {
       "counters": {
@@ -12160,16 +12160,17 @@
     "yeaanna": {
       "counters": {
         "follow": 1,
-        "chat": 4
+        "chat": 5
       },
       "unlockedAchievements": [
         "follow_supporter",
-        "weekend_warrior"
+        "weekend_warrior",
+        "chat_newbie"
       ],
-      "lastUpdated": "2026-12-19T12:46:28Z"
+      "lastUpdated": "2026-12-19T12:51:44Z"
     }
   },
-  "lastUpdated": "2026-12-19T12:47:47Z",
+  "lastUpdated": "2026-12-19T12:51:45Z",
   "totalUsers": 623,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
