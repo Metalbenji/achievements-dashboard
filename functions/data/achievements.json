@@ -3695,7 +3695,7 @@
     "awildbubbles": {
       "counters": {
         "follow": 1,
-        "chat": 5595,
+        "chat": 5598,
         "sub": 57,
         "points_spent": 2350,
         "screenshot": 1,
@@ -3753,7 +3753,7 @@
         "gift_bomb_5",
         "gift_guardian"
       ],
-      "lastUpdated": "2026-12-12T15:45:17Z"
+      "lastUpdated": "2026-12-19T09:47:24Z"
     },
     "majesty81": {
       "counters": {
@@ -11237,12 +11237,14 @@
     },
     "kustardk": {
       "counters": {
-        "follow": 1
+        "follow": 1,
+        "chat": 1
       },
       "unlockedAchievements": [
-        "follow_supporter"
+        "follow_supporter",
+        "weekend_warrior"
       ],
-      "lastUpdated": "2026-08-08T13:27:39Z"
+      "lastUpdated": "2026-12-19T09:47:24Z"
     },
     "blahzay97": {
       "counters": {
@@ -12112,7 +12114,7 @@
       "lastUpdated": "2026-12-06T10:05:12Z"
     }
   },
-  "lastUpdated": "2026-12-19T09:47:02Z",
+  "lastUpdated": "2026-12-19T09:47:25Z",
   "totalUsers": 621,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
