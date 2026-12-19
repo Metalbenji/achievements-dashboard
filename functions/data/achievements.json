@@ -1728,7 +1728,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5241,
+        "chat": 5242,
         "points_spent": 280654,
         "screenshot": 4,
         "follow": 1,
@@ -1814,7 +1814,7 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-19T11:34:50Z"
+      "lastUpdated": "2026-12-19T11:37:04Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -3860,7 +3860,7 @@
     "suze_o_0": {
       "counters": {
         "follow": 1,
-        "chat": 279,
+        "chat": 281,
         "points_spent": 902,
         "effects": 2,
         "sounds": 2
@@ -3880,7 +3880,7 @@
         "chat_frequent",
         "bday2026_attend"
       ],
-      "lastUpdated": "2026-12-12T13:36:50Z"
+      "lastUpdated": "2026-12-19T11:37:08Z"
     },
     "hero_zappz": {
       "counters": {
@@ -8889,7 +8889,7 @@
     "trippledad": {
       "counters": {
         "raid": 2,
-        "chat": 136,
+        "chat": 137,
         "follow": 1,
         "sub": 5,
         "sub_tier": 1,
@@ -8917,7 +8917,7 @@
         "sound_first",
         "sub_committed"
       ],
-      "lastUpdated": "2026-12-19T11:36:16Z"
+      "lastUpdated": "2026-12-19T11:36:44Z"
     },
     "rainbowunicornwatchdog": {
       "counters": {
@@ -10090,7 +10090,7 @@
     "chillidragon": {
       "counters": {
         "follow": 1,
-        "chat": 411,
+        "chat": 413,
         "gift_subs": 30,
         "gift_bombs": 6,
         "total_gift_bomb_subs": 30,
@@ -10101,7 +10101,8 @@
         "clips": 3,
         "sub": 3,
         "sub_tier": 1,
-        "screenshot": 1
+        "screenshot": 1,
+        "sounds": 1
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -10144,9 +10145,10 @@
         "screenshot_first",
         "night_owl",
         "bits_dedicated",
-        "spender_gold"
+        "spender_gold",
+        "sound_first"
       ],
-      "lastUpdated": "2026-12-19T11:36:41Z"
+      "lastUpdated": "2026-12-19T11:37:10Z"
     },
     "prestoncodes3": {
       "counters": {
@@ -12137,7 +12139,7 @@
       "lastUpdated": "2026-12-19T11:04:36Z"
     }
   },
-  "lastUpdated": "2026-12-19T11:36:42Z",
+  "lastUpdated": "2026-12-19T11:37:16Z",
   "totalUsers": 622,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
