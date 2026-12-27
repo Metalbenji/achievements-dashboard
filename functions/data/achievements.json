@@ -1531,7 +1531,7 @@
     },
     "little_lilith_": {
       "counters": {
-        "chat": 6467,
+        "chat": 6468,
         "points_spent": 217551,
         "effects": 29,
         "sub": 24,
@@ -1613,7 +1613,7 @@
         "spender_titanium",
         "sub_diamond"
       ],
-      "lastUpdated": "2026-12-27T12:01:14Z"
+      "lastUpdated": "2026-12-27T12:20:22Z"
     },
     "celran": {
       "counters": {
@@ -1820,7 +1820,7 @@
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4305,
+        "chat": 4307,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1877,7 +1877,7 @@
         "chat_elite",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-27T11:43:21Z"
+      "lastUpdated": "2026-12-27T12:18:19Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2532,11 +2532,11 @@
     },
     "oxmacerxo": {
       "counters": {
-        "points_spent": 147152,
+        "points_spent": 148002,
         "follow": 1,
-        "chat": 1849,
+        "chat": 1852,
         "effects": 166,
-        "screenshot": 24,
+        "screenshot": 25,
         "sounds": 7,
         "bits": 300,
         "sub": 50,
@@ -2597,9 +2597,10 @@
         "gift_starter",
         "bday2026_support",
         "chat_expert",
-        "sub_legendary"
+        "sub_legendary",
+        "screenshot_addict"
       ],
-      "lastUpdated": "2026-12-27T12:12:27Z"
+      "lastUpdated": "2026-12-27T12:21:55Z"
     },
     "syn__________": {
       "counters": {
@@ -10341,7 +10342,7 @@
     },
     "jafewafe": {
       "counters": {
-        "chat": 84,
+        "chat": 89,
         "follow": 1,
         "points_spent": 1000,
         "effects": 1,
@@ -10364,7 +10365,7 @@
         "screenshot_first",
         "spender_bronze"
       ],
-      "lastUpdated": "2026-12-19T11:41:40Z"
+      "lastUpdated": "2026-12-27T12:18:46Z"
     },
     "durindur": {
       "counters": {
@@ -12197,7 +12198,7 @@
       "lastUpdated": "2026-12-19T15:55:59Z"
     }
   },
-  "lastUpdated": "2026-12-27T12:12:28Z",
+  "lastUpdated": "2026-12-27T12:21:57Z",
   "totalUsers": 625,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
