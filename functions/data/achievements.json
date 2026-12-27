@@ -1881,7 +1881,7 @@
     },
     "aladderinsane": {
       "counters": {
-        "chat": 1064,
+        "chat": 1066,
         "follow": 1,
         "sub": 47,
         "points_spent": 97750,
@@ -1925,7 +1925,7 @@
         "chat_enthusiast",
         "chat_champion"
       ],
-      "lastUpdated": "2026-12-27T12:05:50Z"
+      "lastUpdated": "2026-12-27T12:08:01Z"
     },
     "scoman07": {
       "counters": {
@@ -2534,12 +2534,12 @@
       "counters": {
         "points_spent": 147152,
         "follow": 1,
-        "chat": 1848,
+        "chat": 1849,
         "effects": 166,
         "screenshot": 24,
         "sounds": 7,
         "bits": 300,
-        "sub": 49,
+        "sub": 50,
         "interactive": 22,
         "sub_tier": 1,
         "gift_subs": 1
@@ -2599,7 +2599,7 @@
         "chat_expert",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-19T14:48:01Z"
+      "lastUpdated": "2026-12-27T12:12:27Z"
     },
     "syn__________": {
       "counters": {
@@ -12197,7 +12197,7 @@
       "lastUpdated": "2026-12-19T15:55:59Z"
     }
   },
-  "lastUpdated": "2026-12-27T12:05:51Z",
+  "lastUpdated": "2026-12-27T12:12:28Z",
   "totalUsers": 625,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
