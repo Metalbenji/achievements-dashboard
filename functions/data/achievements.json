@@ -2675,7 +2675,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7742,
+        "chat": 7745,
         "points_spent": 197604,
         "effects": 78,
         "sub": 54,
@@ -2785,7 +2785,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-28T11:48:03Z"
+      "lastUpdated": "2026-12-28T11:52:47Z"
     },
     "purgemonster91": {
       "counters": {
@@ -10540,7 +10540,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 952,
+        "chat": 954,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10585,7 +10585,7 @@
         "gift_kind",
         "gift_caring"
       ],
-      "lastUpdated": "2026-12-28T11:43:45Z"
+      "lastUpdated": "2026-12-28T11:52:39Z"
     },
     "vrishcath": {
       "counters": {
@@ -12207,15 +12207,16 @@
     },
     "samoanu": {
       "counters": {
-        "chat": 5
+        "chat": 10
       },
       "unlockedAchievements": [
-        "chat_newbie"
+        "chat_newbie",
+        "chat_talker"
       ],
-      "lastUpdated": "2026-12-28T11:49:21Z"
+      "lastUpdated": "2026-12-28T11:53:11Z"
     }
   },
-  "lastUpdated": "2026-12-28T11:49:22Z",
+  "lastUpdated": "2026-12-28T11:53:12Z",
   "totalUsers": 626,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
