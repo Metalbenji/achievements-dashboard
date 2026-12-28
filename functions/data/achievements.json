@@ -1730,7 +1730,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5400,
+        "chat": 5401,
         "points_spent": 280655,
         "screenshot": 4,
         "follow": 1,
@@ -1816,7 +1816,7 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-28T12:49:01Z"
+      "lastUpdated": "2026-12-28T13:35:45Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -2675,7 +2675,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7754,
+        "chat": 7755,
         "points_spent": 197604,
         "effects": 78,
         "sub": 54,
@@ -2785,7 +2785,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-28T13:13:33Z"
+      "lastUpdated": "2026-12-28T13:35:29Z"
     },
     "purgemonster91": {
       "counters": {
@@ -3343,9 +3343,9 @@
       "counters": {
         "follow": 1,
         "chat": 2774,
-        "points_spent": 160951,
+        "points_spent": 161551,
         "sounds": 14,
-        "effects": 167,
+        "effects": 169,
         "sub": 56,
         "bits": 15374,
         "interactive": 11,
@@ -3444,7 +3444,7 @@
         "interactive_regular",
         "bits_master"
       ],
-      "lastUpdated": "2026-12-28T12:06:39Z"
+      "lastUpdated": "2026-12-28T13:37:26Z"
     },
     "andilippi": {
       "counters": {
@@ -7140,7 +7140,7 @@
       "counters": {
         "points_spent": 21468,
         "special_rewards": 1,
-        "chat": 454,
+        "chat": 455,
         "effects": 4,
         "follow": 1,
         "sub": 13
@@ -7174,7 +7174,7 @@
         "chat_dedicated",
         "bday2026_attend"
       ],
-      "lastUpdated": "2026-12-28T13:06:48Z"
+      "lastUpdated": "2026-12-28T13:37:52Z"
     },
     "otocar": {
       "counters": {
@@ -12230,10 +12230,28 @@
         "follow_supporter"
       ],
       "lastUpdated": "2026-12-28T12:56:01Z"
+    },
+    "kymoren": {
+      "counters": {
+        "gift_subs": 1
+      },
+      "unlockedAchievements": [
+        "gift_starter"
+      ],
+      "lastUpdated": "2026-12-28T13:34:57Z"
+    },
+    "franciswjr97": {
+      "counters": {
+        "follow": 1
+      },
+      "unlockedAchievements": [
+        "follow_supporter"
+      ],
+      "lastUpdated": "2026-12-28T13:38:38Z"
     }
   },
-  "lastUpdated": "2026-12-28T13:34:58Z",
-  "totalUsers": 628,
+  "lastUpdated": "2026-12-28T13:38:39Z",
+  "totalUsers": 630,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
 }
