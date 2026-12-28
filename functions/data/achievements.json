@@ -1730,7 +1730,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5399,
+        "chat": 5400,
         "points_spent": 280655,
         "screenshot": 4,
         "follow": 1,
@@ -1816,11 +1816,11 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-28T11:16:54Z"
+      "lastUpdated": "2026-12-28T12:49:01Z"
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4341,
+        "chat": 4346,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1877,7 +1877,7 @@
         "chat_elite",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-27T13:46:20Z"
+      "lastUpdated": "2026-12-28T12:39:15Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2675,7 +2675,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7745,
+        "chat": 7753,
         "points_spent": 197604,
         "effects": 78,
         "sub": 54,
@@ -2785,7 +2785,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-28T11:52:47Z"
+      "lastUpdated": "2026-12-28T12:27:39Z"
     },
     "purgemonster91": {
       "counters": {
@@ -3140,7 +3140,7 @@
     },
     "soundalerts": {
       "counters": {
-        "chat": 174
+        "chat": 175
       },
       "unlockedAchievements": [
         "weekend_warrior",
@@ -3152,7 +3152,7 @@
         "chat_regular",
         "bday2026_attend"
       ],
-      "lastUpdated": "2026-12-19T14:42:44Z"
+      "lastUpdated": "2026-12-28T12:54:33Z"
     },
     "gwinniejones": {
       "counters": {
@@ -3324,7 +3324,7 @@
     "bludshed187": {
       "counters": {
         "follow": 1,
-        "chat": 114,
+        "chat": 117,
         "points_spent": 1
       },
       "unlockedAchievements": [
@@ -3337,12 +3337,12 @@
         "first_caller",
         "chat_regular"
       ],
-      "lastUpdated": "2026-12-27T11:01:20Z"
+      "lastUpdated": "2026-12-28T12:08:46Z"
     },
     "mistycal_eu": {
       "counters": {
         "follow": 1,
-        "chat": 2772,
+        "chat": 2774,
         "points_spent": 160951,
         "sounds": 14,
         "effects": 167,
@@ -3444,7 +3444,7 @@
         "interactive_regular",
         "bits_master"
       ],
-      "lastUpdated": "2026-12-28T11:07:58Z"
+      "lastUpdated": "2026-12-28T12:06:39Z"
     },
     "andilippi": {
       "counters": {
@@ -3699,7 +3699,7 @@
     "awildbubbles": {
       "counters": {
         "follow": 1,
-        "chat": 5621,
+        "chat": 5627,
         "sub": 57,
         "points_spent": 2350,
         "screenshot": 1,
@@ -3757,7 +3757,7 @@
         "gift_bomb_5",
         "gift_guardian"
       ],
-      "lastUpdated": "2026-12-28T11:11:54Z"
+      "lastUpdated": "2026-12-28T12:38:35Z"
     },
     "majesty81": {
       "counters": {
@@ -10540,7 +10540,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 954,
+        "chat": 963,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10585,7 +10585,7 @@
         "gift_kind",
         "gift_caring"
       ],
-      "lastUpdated": "2026-12-28T11:52:39Z"
+      "lastUpdated": "2026-12-28T12:03:27Z"
     },
     "vrishcath": {
       "counters": {
@@ -12207,17 +12207,33 @@
     },
     "samoanu": {
       "counters": {
-        "chat": 10
+        "chat": 14
       },
       "unlockedAchievements": [
         "chat_newbie",
         "chat_talker"
       ],
-      "lastUpdated": "2026-12-28T11:53:11Z"
+      "lastUpdated": "2026-12-28T11:54:19Z"
+    },
+    "vephoenix": {
+      "counters": {
+        "chat": 3
+      },
+      "unlockedAchievements": [],
+      "lastUpdated": "2026-12-28T12:43:55Z"
+    },
+    "officialalexonwheels": {
+      "counters": {
+        "follow": 1
+      },
+      "unlockedAchievements": [
+        "follow_supporter"
+      ],
+      "lastUpdated": "2026-12-28T12:56:01Z"
     }
   },
-  "lastUpdated": "2026-12-28T11:53:12Z",
-  "totalUsers": 626,
+  "lastUpdated": "2026-12-28T12:56:03Z",
+  "totalUsers": 628,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
 }
