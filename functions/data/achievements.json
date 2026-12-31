@@ -4227,7 +4227,7 @@
       "counters": {
         "sub": 38,
         "follow": 1,
-        "chat": 557,
+        "chat": 558,
         "points_spent": 1101,
         "effects": 2
       },
@@ -4258,7 +4258,7 @@
         "birthday_person",
         "night_owl"
       ],
-      "lastUpdated": "2026-12-31T22:22:21Z"
+      "lastUpdated": "2026-12-31T22:23:07Z"
     },
     "ppodsedly97": {
       "counters": {
@@ -10998,7 +10998,7 @@
     },
     "larussowow": {
       "counters": {
-        "chat": 15,
+        "chat": 16,
         "follow": 1
       },
       "unlockedAchievements": [
@@ -11006,9 +11006,10 @@
         "bday2026_attend",
         "chat_newbie",
         "follow_supporter",
-        "chat_talker"
+        "chat_talker",
+        "night_owl"
       ],
-      "lastUpdated": "2026-11-04T21:29:02Z"
+      "lastUpdated": "2026-12-31T22:35:27Z"
     },
     "mimi2876": {
       "counters": {
@@ -12259,7 +12260,7 @@
       "lastUpdated": "2026-12-31T20:45:46Z"
     }
   },
-  "lastUpdated": "2026-12-31T22:22:22Z",
+  "lastUpdated": "2026-12-31T22:35:28Z",
   "totalUsers": 631,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
