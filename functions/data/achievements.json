@@ -1628,7 +1628,7 @@
     },
     "dmustain": {
       "counters": {
-        "chat": 285,
+        "chat": 286,
         "points_spent": 5150,
         "effects": 13,
         "follow": 1,
@@ -1654,7 +1654,7 @@
         "spender_iron",
         "early_bird"
       ],
-      "lastUpdated": "2027-01-01T00:00:34Z"
+      "lastUpdated": "2027-01-01T00:12:16Z"
     },
     "miromaaldis": {
       "counters": {
@@ -1731,12 +1731,12 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5423,
-        "points_spent": 309855,
+        "chat": 5425,
+        "points_spent": 329855,
         "screenshot": 4,
         "follow": 1,
         "sub": 60,
-        "sounds": 14,
+        "sounds": 15,
         "effects": 23,
         "interactive": 9,
         "raid": 9,
@@ -1815,9 +1815,10 @@
         "chat_elite",
         "gift_bomb_5",
         "bits_steady",
-        "sub_eternal"
+        "sub_eternal",
+        "sound_dj"
       ],
-      "lastUpdated": "2027-01-01T00:04:39Z"
+      "lastUpdated": "2027-01-01T00:14:48Z"
     },
     "marcusmaximi": {
       "counters": {
@@ -2676,7 +2677,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7807,
+        "chat": 7811,
         "points_spent": 198605,
         "effects": 78,
         "sub": 54,
@@ -2786,7 +2787,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2027-01-01T00:07:19Z"
+      "lastUpdated": "2027-01-01T00:14:32Z"
     },
     "purgemonster91": {
       "counters": {
@@ -3343,7 +3344,7 @@
     "mistycal_eu": {
       "counters": {
         "follow": 1,
-        "chat": 2804,
+        "chat": 2805,
         "points_spent": 163051,
         "sounds": 14,
         "effects": 170,
@@ -3445,7 +3446,7 @@
         "interactive_regular",
         "bits_master"
       ],
-      "lastUpdated": "2027-01-01T00:06:24Z"
+      "lastUpdated": "2027-01-01T00:11:30Z"
     },
     "andilippi": {
       "counters": {
@@ -11494,7 +11495,7 @@
     "fleabagarcade": {
       "counters": {
         "follow": 1,
-        "chat": 22
+        "chat": 24
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -11504,7 +11505,7 @@
         "night_owl",
         "early_bird"
       ],
-      "lastUpdated": "2027-01-01T00:07:29Z"
+      "lastUpdated": "2027-01-01T00:10:43Z"
     },
     "lpsforthewin": {
       "counters": {
@@ -12265,7 +12266,7 @@
       "lastUpdated": "2026-12-31T20:45:46Z"
     }
   },
-  "lastUpdated": "2027-01-01T00:07:30Z",
+  "lastUpdated": "2027-01-01T00:14:49Z",
   "totalUsers": 631,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
