@@ -1628,7 +1628,7 @@
     },
     "dmustain": {
       "counters": {
-        "chat": 282,
+        "chat": 285,
         "points_spent": 5150,
         "effects": 13,
         "follow": 1,
@@ -1651,9 +1651,10 @@
         "effect_collector",
         "chat_frequent",
         "interactive_first",
-        "spender_iron"
+        "spender_iron",
+        "early_bird"
       ],
-      "lastUpdated": "2026-12-31T22:04:57Z"
+      "lastUpdated": "2027-01-01T00:00:34Z"
     },
     "miromaaldis": {
       "counters": {
@@ -1730,7 +1731,7 @@
     },
     "ramdon101": {
       "counters": {
-        "chat": 5419,
+        "chat": 5421,
         "points_spent": 309855,
         "screenshot": 4,
         "follow": 1,
@@ -1816,11 +1817,11 @@
         "bits_steady",
         "sub_eternal"
       ],
-      "lastUpdated": "2026-12-31T23:13:59Z"
+      "lastUpdated": "2026-12-31T23:59:06Z"
     },
     "marcusmaximi": {
       "counters": {
-        "chat": 4366,
+        "chat": 4371,
         "points_spent": 76211,
         "interactive": 65,
         "follow": 1,
@@ -1877,7 +1878,7 @@
         "chat_elite",
         "sub_legendary"
       ],
-      "lastUpdated": "2026-12-31T23:13:17Z"
+      "lastUpdated": "2026-12-31T23:54:05Z"
     },
     "aladderinsane": {
       "counters": {
@@ -2675,7 +2676,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7793,
+        "chat": 7795,
         "points_spent": 198605,
         "effects": 78,
         "sub": 54,
@@ -2785,7 +2786,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-31T23:26:56Z"
+      "lastUpdated": "2026-12-31T23:59:47Z"
     },
     "purgemonster91": {
       "counters": {
@@ -3342,7 +3343,7 @@
     "mistycal_eu": {
       "counters": {
         "follow": 1,
-        "chat": 2800,
+        "chat": 2801,
         "points_spent": 162551,
         "sounds": 14,
         "effects": 169,
@@ -3444,7 +3445,7 @@
         "interactive_regular",
         "bits_master"
       ],
-      "lastUpdated": "2026-12-31T23:22:47Z"
+      "lastUpdated": "2027-01-01T00:00:08Z"
     },
     "andilippi": {
       "counters": {
@@ -10543,7 +10544,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 968,
+        "chat": 970,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10588,7 +10589,7 @@
         "gift_kind",
         "gift_caring"
       ],
-      "lastUpdated": "2026-12-31T23:14:28Z"
+      "lastUpdated": "2026-12-31T23:59:36Z"
     },
     "vrishcath": {
       "counters": {
@@ -11492,7 +11493,7 @@
     "fleabagarcade": {
       "counters": {
         "follow": 1,
-        "chat": 19
+        "chat": 21
       },
       "unlockedAchievements": [
         "follow_supporter",
@@ -11501,7 +11502,7 @@
         "chat_talker",
         "night_owl"
       ],
-      "lastUpdated": "2026-12-31T23:43:02Z"
+      "lastUpdated": "2026-12-31T23:59:32Z"
     },
     "lpsforthewin": {
       "counters": {
@@ -12262,7 +12263,7 @@
       "lastUpdated": "2026-12-31T20:45:46Z"
     }
   },
-  "lastUpdated": "2026-12-31T23:43:03Z",
+  "lastUpdated": "2027-01-01T00:00:35Z",
   "totalUsers": 631,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
