@@ -2676,7 +2676,7 @@
     "nicolaswuffwuff": {
       "counters": {
         "follow": 1,
-        "chat": 7795,
+        "chat": 7797,
         "points_spent": 198605,
         "effects": 78,
         "sub": 54,
@@ -2786,7 +2786,7 @@
         "total_donation_legend",
         "chat_supreme"
       ],
-      "lastUpdated": "2026-12-31T23:59:47Z"
+      "lastUpdated": "2027-01-01T00:01:02Z"
     },
     "purgemonster91": {
       "counters": {
@@ -3343,7 +3343,7 @@
     "mistycal_eu": {
       "counters": {
         "follow": 1,
-        "chat": 2801,
+        "chat": 2802,
         "points_spent": 162551,
         "sounds": 14,
         "effects": 169,
@@ -3445,7 +3445,7 @@
         "interactive_regular",
         "bits_master"
       ],
-      "lastUpdated": "2027-01-01T00:00:08Z"
+      "lastUpdated": "2027-01-01T00:00:41Z"
     },
     "andilippi": {
       "counters": {
@@ -10544,7 +10544,7 @@
     "gullible84": {
       "counters": {
         "follow": 1,
-        "chat": 970,
+        "chat": 971,
         "sub": 25,
         "points_spent": 300,
         "effects": 1,
@@ -10587,9 +10587,10 @@
         "gift_bomb_5",
         "gift_bombs_first",
         "gift_kind",
-        "gift_caring"
+        "gift_caring",
+        "early_bird"
       ],
-      "lastUpdated": "2026-12-31T23:59:36Z"
+      "lastUpdated": "2027-01-01T00:01:02Z"
     },
     "vrishcath": {
       "counters": {
@@ -12263,7 +12264,7 @@
       "lastUpdated": "2026-12-31T20:45:46Z"
     }
   },
-  "lastUpdated": "2027-01-01T00:00:35Z",
+  "lastUpdated": "2027-01-01T00:01:03Z",
   "totalUsers": 631,
   "totalAchievements": 159,
   "generatedBy": "Streamer.bot Achievement System"
